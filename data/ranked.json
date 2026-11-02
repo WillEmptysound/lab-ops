@@ -1,27 +1,103 @@
 {
-  "scannedAt": "2026-10-26T14:47:21Z",
-  "count": 4,
-  "countLarge": 4,
+  "scannedAt": "2026-11-02T17:43:34Z",
+  "count": 7,
+  "countLarge": 7,
   "countSmall": 0,
   "topIssues": [
     {
-      "score": 51,
-      "repo": "nvaccess/nvda",
-      "number": 21022,
-      "title": "Braille Viewer draws two braille patterns wrongly (U+28CC, U+2873) because of glyph errors in FreeMono-FixedBraille.ttf",
-      "url": "https://github.com/nvaccess/nvda/issues/21022",
-      "queryLabel": "good first issue",
+      "score": 45,
+      "repo": "alphagov/govuk-design-system",
+      "number": 6333,
+      "title": "Update Organisation colours section to link to GOV.UK Frontend technical documentation",
+      "url": "https://github.com/alphagov/govuk-design-system/issues/6333",
+      "queryLabel": "documentation",
       "labels": [
-        "p4",
-        "audience/a11y-tester",
-        "good first issue",
-        "triaged"
+        "documentation"
       ],
-      "createdAt": "2026-10-17T17:19:33Z",
-      "updatedAt": "2026-10-20T02:44:22Z",
+      "createdAt": "2026-10-27T14:25:03Z",
+      "updatedAt": "2026-10-27T14:25:25Z",
       "daysSinceUpdate": 6,
-      "daysSinceCreate": 8,
+      "daysSinceCreate": 6,
+      "commentCount": 0,
+      "recentActivity": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 2,
+        "done": 0
+      },
+      "bodyExcerpt": "<!--\n\n  This is a template for any issues that aren’t bug reports or new feature requests. The headings in this section provide examples of the information you might want to include, but feel free to add/delete sections where appropriate.\n\n-->\n\n## What\n\nUpdate Organisation colours section to link to",
+      "recentComments": [],
+      "repoClass": "large"
+    },
+    {
+      "score": 28,
+      "repo": "downshift-js/downshift",
+      "number": 1654,
+      "title": "Add react-virtual support",
+      "url": "https://github.com/downshift-js/downshift/issues/1654",
+      "queryLabel": "help wanted",
+      "labels": [
+        "help wanted",
+        "docs"
+      ],
+      "createdAt": "2025-07-14T14:39:30Z",
+      "updatedAt": "2026-11-02T14:53:41Z",
+      "daysSinceUpdate": 0,
+      "daysSinceCreate": 476,
       "commentCount": 3,
+      "recentActivity": 2,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "Hi,\n\nCould you add https://tanstack.com/virtual support, at least [optionally](https://docs.npmjs.com/cli/v11/configuring-npm/package-json#optionaldependencies)?\n\nBy being maintained by the lib itself, it would help with potential upgrades / breaking changes, while providing the benefits of it.\n\nPos",
+      "recentComments": [
+        {
+          "author": "seedydocloop",
+          "association": "NONE",
+          "createdAt": "2026-11-02T14:53:20Z",
+          "excerpt": "> 3\\. I have the TanStack Virtual v3 migration prepared and validated locally, but noticed that downshift-js/downshift-examples does not include a LICENSE or contribution guidance. Before opening a PR"
+        },
+        {
+          "author": "Huzaifa-Asif",
+          "association": "NONE",
+          "createdAt": "2026-10-04T07:17:17Z",
+          "excerpt": "I have the TanStack Virtual v3 migration prepared and validated locally, but noticed that downshift-js/downshift-examples does not include a LICENSE or contribution guidance. Before opening a PR there"
+        },
+        {
+          "author": "silviuaavram",
+          "association": "COLLABORATOR",
+          "createdAt": "2026-02-20T10:06:48Z",
+          "excerpt": "That would be a good idea! We could add it in the [examples repo](https://github.com/downshift-js/downshift-examples) and also link it in the docsite."
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": 26,
+      "repo": "adobe/react-spectrum",
+      "number": 2806,
+      "title": "Unit in NumberField cannot be deleted (for some units/ unit-displays)",
+      "url": "https://github.com/adobe/react-spectrum/issues/2806",
+      "queryLabel": "help wanted",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "createdAt": "2022-02-04T15:55:35Z",
+      "updatedAt": "2026-10-30T10:17:56Z",
+      "daysSinceUpdate": 3,
+      "daysSinceCreate": 1732,
+      "commentCount": 12,
       "recentActivity": 3,
       "maintainerGreen": 0,
       "maintainerRed": 0,
@@ -32,46 +108,47 @@
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Steps to reproduce:\n\n1. Open the Braille Viewer (NVDA menu > Tools > Braille Viewer).\n2. Use an output table that produces braille pattern U+28CC (dots 3-4-7-8) or U+2873 (dots 1-2-5-6-7). The simplest way: set the output table to Chinese (Taiwan, Mandarin) `zh-tw.ctb`, open Notepad and type or ",
+      "bodyExcerpt": "<!---\nThanks for filing an issue 😄! Before you submit, please read the following:\n\nSearch open/closed issues before submitting since someone might have asked the same thing before!\n-->\n\n# 🐛 Bug Report \nI am using the useNumberField with the \"formatOptions\" option to add units to the number fields.\n\n",
       "recentComments": [
         {
-          "author": "seanbudd",
-          "association": "MEMBER",
-          "createdAt": "2026-10-20T02:44:14Z",
-          "excerpt": "nope oops I meant #17396"
-        },
-        {
-          "author": "hurthuang",
+          "author": "dilipsaroj",
           "association": "NONE",
-          "createdAt": "2026-10-20T02:24:12Z",
-          "excerpt": "Thanks! I think the link may be meant for #17781 rather than #21030. #17781 reports exactly these two glyphs in Czech 8-dot computer braille (Ť 12567 shown as 1267 = U+2873, Ź 3478 shown as 23478 = U+"
+          "createdAt": "2026-10-30T10:17:56Z",
+          "excerpt": "@teoarjun are you still planning to open a PR for this? If not, I'd like to pick it up with the approach snowystinger suggested (accept a partial unit literal, falling back to deleting the whole unit)"
         },
         {
-          "author": "seanbudd",
+          "author": "snowystinger",
           "association": "MEMBER",
-          "createdAt": "2026-10-19T23:27:29Z",
-          "excerpt": "Related #17396, we think it's worth switching to Segoe UI now"
+          "createdAt": "2026-09-29T09:21:37Z",
+          "excerpt": "> The straightforward fix is to let isValidPartialNumber accept a remainder that is a prefix of some known literal\n\nI think this would be the goal so that typing works as you noted. If there are tests"
+        },
+        {
+          "author": "teoarjun",
+          "association": "NONE",
+          "createdAt": "2026-09-28T12:33:18Z",
+          "excerpt": "This reproduces at the parser level, independent of React, and the behaviour tracks the length of the unit's literal text. Walking a backspace one character at a time from the formatted value, with `i"
         }
       ],
       "repoClass": "large"
     },
     {
-      "score": 34,
-      "repo": "adobe/react-spectrum",
-      "number": 10310,
-      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
-      "url": "https://github.com/adobe/react-spectrum/issues/10310",
-      "queryLabel": "help wanted",
+      "score": 26,
+      "repo": "nvaccess/nvda",
+      "number": 18922,
+      "title": "Opening the NVDA menu moves the mouse pointer",
+      "url": "https://github.com/nvaccess/nvda/issues/18922",
+      "queryLabel": "good first issue",
       "labels": [
-        "bug",
-        "help wanted",
-        "accessibility"
+        "component/NVDA-GUI",
+        "p4",
+        "good first issue",
+        "triaged"
       ],
-      "createdAt": "2026-07-07T12:41:02Z",
-      "updatedAt": "2026-10-20T21:54:56Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 111,
-      "commentCount": 7,
+      "createdAt": "2025-09-14T23:35:44Z",
+      "updatedAt": "2026-11-02T09:11:56Z",
+      "daysSinceUpdate": 0,
+      "daysSinceCreate": 413,
+      "commentCount": 1,
       "recentActivity": 1,
       "maintainerGreen": 0,
       "maintainerRed": 0,
@@ -82,31 +159,126 @@
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Provide a general summary of the issue here\n\nScenario: `useInteractionModality` reports \"mouse\" when screen reader user interacts\n   GIVEN a user has started their screenreader (JAWS or NVDA) and a chromium browser (Chrome)\n   WHEN the user interacts with the page clicking a button\n   THEN the h",
+      "bodyExcerpt": "<!-- Please read the text in this edit field before filling it in.\nPlease thoroughly read NVDA's wiki article on how to fill in this template, including how to provide the required files.\nIssues may be closed if the required information is not present.\nhttps://github.com/nvaccess/nvda/blob/master/pr",
       "recentComments": [
         {
-          "author": "chanellebingham",
+          "author": "Sanilas-ai",
           "association": "NONE",
-          "createdAt": "2026-10-20T21:54:56Z",
-          "excerpt": "I measured this on Windows 11 (26H2, build 26300) with Chrome 155.0.8059.40 and NVDA 2026.2, after seeing #10316 was closed. I'm posting the data because it may explain why no event-based check has wo"
-        },
-        {
-          "author": "jesusgalhub",
-          "association": "NONE",
-          "createdAt": "2026-07-15T06:34:51Z",
-          "excerpt": "I created this issue. Feel free to comment and add any information\nhttps://issuetracker.google.com/issues/534943063"
-        },
-        {
-          "author": "LFDanLu",
-          "association": "MEMBER",
-          "createdAt": "2026-07-14T16:38:33Z",
-          "excerpt": "yep, definitely can, probably in the same vein as https://issuetracker.google.com/issues/40805554 which we reported for Talkback. I need to find some time to update that ticket (hopefully soon), and c"
+          "createdAt": "2026-11-02T09:11:56Z",
+          "excerpt": "I'd like to take this good first issue: keep the mouse pointer from jumping when the NVDA menu opens (restore position or slight menu offset). I'll open one PR and enable maintainer edits."
         }
       ],
       "repoClass": "large"
     },
     {
-      "score": 34,
+      "score": -6,
+      "repo": "nvaccess/nvda",
+      "number": 20478,
+      "title": "Increase the maximum value limit for the \"Maximum number of characters on one line\" setting control.",
+      "url": "https://github.com/nvaccess/nvda/issues/20478",
+      "queryLabel": "good first issue",
+      "labels": [
+        "component/NVDA-GUI",
+        "p4",
+        "feature",
+        "good first issue",
+        "triaged"
+      ],
+      "createdAt": "2026-07-10T02:34:26Z",
+      "updatedAt": "2026-10-28T19:59:34Z",
+      "daysSinceUpdate": 4,
+      "daysSinceCreate": 115,
+      "commentCount": 11,
+      "recentActivity": 1,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "### Is your feature request related to a problem? Please describe.\n\nWhen browse mode is set to use screen layout navigation, paragraphs exceeding 250 characters are frequently encountered.\n\n### Describe the solution you'd like\n\nIncrease the maximum value limit for the \"Maximum number of characters o",
+      "recentComments": [
+        {
+          "author": "think-tank0",
+          "association": "NONE",
+          "createdAt": "2026-10-28T19:59:34Z",
+          "excerpt": "Hi, I see #20495 was rejected and #20639 was closed as abandoned, with no activity since. I'll pick this issue if assigned. I will first set up my dev environment and confirm the current 250 character"
+        },
+        {
+          "author": "Rasaec5",
+          "association": "NONE",
+          "createdAt": "2026-07-14T23:52:18Z",
+          "excerpt": "I will definitely take on the issue, and ensure that my contribution matches the guidelines."
+        },
+        {
+          "author": "seanbudd",
+          "association": "MEMBER",
+          "createdAt": "2026-07-14T23:12:30Z",
+          "excerpt": "@Mubashir78's PR has been rejected. Please feel free to continue to work on it. Let us know if you no longer plan to work on it and we can @Mubashir78 the green light to start work again."
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -78,
+      "repo": "dequelabs/axe-core",
+      "number": 3055,
+      "title": "axe-core timeout with mock timer in JS unit tests",
+      "url": "https://github.com/dequelabs/axe-core/issues/3055",
+      "queryLabel": "help wanted",
+      "labels": [
+        "help wanted"
+      ],
+      "createdAt": "2021-06-30T19:35:23Z",
+      "updatedAt": "2026-11-02T17:12:48Z",
+      "daysSinceUpdate": 0,
+      "daysSinceCreate": 1950,
+      "commentCount": 10,
+      "recentActivity": 1,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [
+        {
+          "number": 5518,
+          "title": "fix(core): resolve axe.run when fake timers are installed",
+          "url": "https://github.com/dequelabs/axe-core/pull/5518",
+          "createdAt": "2026-11-02T17:14:54Z"
+        }
+      ],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "Product: axe-core\n\nExpectation: axe-core does not timeout when timer is mocked in JS unit tests\n\nActual: When mock timers are used with axe (e.g. [jest.useFakeTimers()](https://jestjs.io/docs/timer-mocks)), tests fail with error \"Timeout - Async callback was not invoked within the 5000ms timeout spe",
+      "recentComments": [
+        {
+          "author": "ifrederico",
+          "association": "NONE",
+          "createdAt": "2026-11-02T17:12:47Z",
+          "excerpt": "Hi! I'd like to take this one. The hang comes from the deferred `setTimeout(resolve, 0)` in `lib/core/base/rule.js` (added in #1172), which never fires once fake timers replace the global. My plan is "
+        },
+        {
+          "author": "clyncha",
+          "association": "NONE",
+          "createdAt": "2024-09-16T20:43:17Z",
+          "excerpt": "Was this ever solved? I'm seeing the same issue even if I advance my timer before using axe()"
+        },
+        {
+          "author": "compulim",
+          "association": "NONE",
+          "createdAt": "2023-06-08T07:49:18Z",
+          "excerpt": "I think `axe-core` should add an option to `axe.configure()` and allow passing the real `setTimeout` in case the clock is faked/polluted.\n\nAFAIK, `axe-core` use `setTimeout` for checking things across"
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -102,
       "repo": "nvaccess/nvda",
       "number": 20118,
       "title": "error copying NVDA user settings",
@@ -120,16 +292,23 @@
         "triaged"
       ],
       "createdAt": "2026-05-12T03:35:53Z",
-      "updatedAt": "2026-10-24T14:34:14Z",
+      "updatedAt": "2026-10-30T20:59:43Z",
       "daysSinceUpdate": 2,
-      "daysSinceCreate": 167,
-      "commentCount": 5,
-      "recentActivity": 1,
+      "daysSinceCreate": 174,
+      "commentCount": 7,
+      "recentActivity": 3,
       "maintainerGreen": 0,
       "maintainerRed": 0,
-      "claimedRecent": 0,
+      "claimedRecent": 1,
       "prSubmitted": 0,
-      "linkedOpenPRs": [],
+      "linkedOpenPRs": [
+        {
+          "number": 21090,
+          "title": "Retry locked user settings files during secure screen copy",
+          "url": "https://github.com/nvaccess/nvda/pull/21090",
+          "createdAt": "2026-10-30T20:50:07Z"
+        }
+      ],
       "checkboxes": {
         "total": 0,
         "done": 0
@@ -139,63 +318,20 @@
         {
           "author": "b-tanyileke",
           "association": "NONE",
+          "createdAt": "2026-10-30T20:59:42Z",
+          "excerpt": "I finished the controlled reproduction and opened draft PR #21090.\n\nEnvironment before the fix:\n\n- Windows 11 26H2 build 26300.9711\n- NVDA 2027.1.0dev built from commit `40e2df64`\n- No add-ons install"
+        },
+        {
+          "author": "b-tanyileke",
+          "association": "NONE",
+          "createdAt": "2026-10-27T04:29:40Z",
+          "excerpt": "Quick update: I'm still working on this and reviewing the relevant copy and retry behavior. I'll share the complete findings soon."
+        },
+        {
+          "author": "b-tanyileke",
+          "association": "NONE",
           "createdAt": "2026-10-24T14:34:14Z",
           "excerpt": "I saw #20635 was closed without a response from its author, so I'd like to pick this up. My first step will be to reproduce the \"Error copying NVDA user settings\" failure on Windows 11 by holding a co"
-        },
-        {
-          "author": "yasumorishima",
-          "association": "NONE",
-          "createdAt": "2026-08-09T12:35:54Z",
-          "excerpt": "I'd like to work on this.\n\nFollowing @seanbudd's suggestion above: `installer.tryCopyFile` raises as soon as `CopyFile` fails and no destination file was created, and `config._setSystemConfig` calls i"
-        },
-        {
-          "author": "vladdragomir1983",
-          "association": "NONE",
-          "createdAt": "2026-05-31T15:02:43Z",
-          "excerpt": "Hello, I'm having exactly the same problem. This never happened before, and it doesn't exist on my old computer still using NVDA 2025. The only difference: my list of add-ons is not the same."
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 9,
-      "repo": "adobe/react-spectrum",
-      "number": 10825,
-      "title": "S2 docs: Card anatomy examples close <CardPreview> with </CardView>",
-      "url": "https://github.com/adobe/react-spectrum/issues/10825",
-      "queryLabel": "good first issue",
-      "labels": [
-        "documentation",
-        "good first issue"
-      ],
-      "createdAt": "2026-10-22T03:54:55Z",
-      "updatedAt": "2026-10-22T09:13:00Z",
-      "daysSinceUpdate": 4,
-      "daysSinceCreate": 4,
-      "commentCount": 2,
-      "recentActivity": 2,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 1,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "In `packages/dev/s2-docs/pages/s2/Card.mdx` on main (e36b8c2), the anatomy examples for `AssetCard`, `UserCard` and `ProductCard` open `<CardPreview>` and close it with `</CardView>`:\n\n- AssetCard: lines 289-291\n- UserCard: lines 306-308\n- ProductCard: lines 325-327\n\nCopying them gives invalid JSX. ",
-      "recentComments": [
-        {
-          "author": "hamzabhulla",
-          "association": "NONE",
-          "createdAt": "2026-10-22T09:13:00Z",
-          "excerpt": "I saw someone has already offered to work on this. If it’s still available, I’d be happy to take it on. I can fix the three examples and check the matching skill reference too."
-        },
-        {
-          "author": "MannXo",
-          "association": "NONE",
-          "createdAt": "2026-10-22T06:53:11Z",
-          "excerpt": "Can I take this? I have some time to work on it this week."
         }
       ],
       "repoClass": "large"
@@ -203,12 +339,12 @@
   ],
   "allRanked": [
     {
-      "score": 51,
-      "repo": "nvaccess/nvda",
+      "score": 45,
+      "repo": "alphagov/govuk-design-system",
       "repoClass": "large",
-      "number": 21022,
-      "title": "Braille Viewer draws two braille patterns wrongly (U+28CC, U+2873) because of glyph errors in FreeMono-FixedBraille.ttf",
-      "url": "https://github.com/nvaccess/nvda/issues/21022",
+      "number": 6333,
+      "title": "Update Organisation colours section to link to GOV.UK Frontend technical documentation",
+      "url": "https://github.com/alphagov/govuk-design-system/issues/6333",
       "daysSinceUpdate": 6,
       "claimedRecent": 0,
       "prSubmitted": 0,
@@ -217,13 +353,13 @@
       "maintainerRed": 0
     },
     {
-      "score": 34,
-      "repo": "adobe/react-spectrum",
+      "score": 28,
+      "repo": "downshift-js/downshift",
       "repoClass": "large",
-      "number": 10310,
-      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
-      "url": "https://github.com/adobe/react-spectrum/issues/10310",
-      "daysSinceUpdate": 5,
+      "number": 1654,
+      "title": "Add react-virtual support",
+      "url": "https://github.com/downshift-js/downshift/issues/1654",
+      "daysSinceUpdate": 0,
       "claimedRecent": 0,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
@@ -231,30 +367,72 @@
       "maintainerRed": 0
     },
     {
-      "score": 34,
+      "score": 26,
+      "repo": "adobe/react-spectrum",
+      "repoClass": "large",
+      "number": 2806,
+      "title": "Unit in NumberField cannot be deleted (for some units/ unit-displays)",
+      "url": "https://github.com/adobe/react-spectrum/issues/2806",
+      "daysSinceUpdate": 3,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": 26,
+      "repo": "nvaccess/nvda",
+      "repoClass": "large",
+      "number": 18922,
+      "title": "Opening the NVDA menu moves the mouse pointer",
+      "url": "https://github.com/nvaccess/nvda/issues/18922",
+      "daysSinceUpdate": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": -6,
+      "repo": "nvaccess/nvda",
+      "repoClass": "large",
+      "number": 20478,
+      "title": "Increase the maximum value limit for the \"Maximum number of characters on one line\" setting control.",
+      "url": "https://github.com/nvaccess/nvda/issues/20478",
+      "daysSinceUpdate": 4,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": -78,
+      "repo": "dequelabs/axe-core",
+      "repoClass": "large",
+      "number": 3055,
+      "title": "axe-core timeout with mock timer in JS unit tests",
+      "url": "https://github.com/dequelabs/axe-core/issues/3055",
+      "daysSinceUpdate": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 1,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": -102,
       "repo": "nvaccess/nvda",
       "repoClass": "large",
       "number": 20118,
       "title": "error copying NVDA user settings",
       "url": "https://github.com/nvaccess/nvda/issues/20118",
       "daysSinceUpdate": 2,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 9,
-      "repo": "adobe/react-spectrum",
-      "repoClass": "large",
-      "number": 10825,
-      "title": "S2 docs: Card anatomy examples close <CardPreview> with </CardView>",
-      "url": "https://github.com/adobe/react-spectrum/issues/10825",
-      "daysSinceUpdate": 4,
       "claimedRecent": 1,
       "prSubmitted": 0,
-      "linkedOpenPRs": 0,
+      "linkedOpenPRs": 1,
       "maintainerGreen": 0,
       "maintainerRed": 0
     }
