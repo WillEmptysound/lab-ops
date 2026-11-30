@@ -1,85 +1,27 @@
 {
-  "scannedAt": "2026-11-23T19:45:57Z",
-  "count": 9,
-  "countLarge": 9,
+  "scannedAt": "2026-11-30T20:45:09Z",
+  "count": 4,
+  "countLarge": 4,
   "countSmall": 0,
   "topIssues": [
     {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
-      "number": 6333,
-      "title": "Update Organisation colours section to link to GOV.UK Frontend technical documentation",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6333",
-      "queryLabel": "documentation",
+      "score": 36,
+      "repo": "adobe/react-spectrum",
+      "number": 10310,
+      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
+      "url": "https://github.com/adobe/react-spectrum/issues/10310",
+      "queryLabel": "help wanted",
       "labels": [
-        "documentation",
-        "colour"
+        "bug",
+        "help wanted",
+        "accessibility"
       ],
-      "createdAt": "2026-10-27T14:25:03Z",
-      "updatedAt": "2026-11-18T15:46:08Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 27,
-      "commentCount": 0,
-      "recentActivity": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 2,
-        "done": 0
-      },
-      "bodyExcerpt": "<!--\n\n  This is a template for any issues that aren’t bug reports or new feature requests. The headings in this section provide examples of the information you might want to include, but feel free to add/delete sections where appropriate.\n\n-->\n\n## What\n\nUpdate Organisation colours section to link to",
-      "recentComments": [],
-      "repoClass": "large"
-    },
-    {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
-      "number": 6358,
-      "title": "Update documentation of colours page to link the component specific colours that exist",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6358",
-      "queryLabel": "documentation",
-      "labels": [
-        "documentation",
-        "colour"
-      ],
-      "createdAt": "2026-10-30T14:37:08Z",
-      "updatedAt": "2026-11-18T15:46:04Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 24,
-      "commentCount": 0,
-      "recentActivity": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 1,
-        "done": 0
-      },
-      "bodyExcerpt": "<!--\n\n  This is a template for any issues that aren’t bug reports or new feature requests. The headings in this section provide examples of the information you might want to include, but feel free to add/delete sections where appropriate.\n\n-->\n\n## What\n\nUpdate documentation of colours page to link t",
-      "recentComments": [],
-      "repoClass": "large"
-    },
-    {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
-      "number": 6416,
-      "title": "Contribution docs on redirecting pages is outdated",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6416",
-      "queryLabel": "documentation",
-      "labels": [
-        "documentation"
-      ],
-      "createdAt": "2026-11-20T13:46:25Z",
-      "updatedAt": "2026-11-20T13:46:25Z",
-      "daysSinceUpdate": 3,
-      "daysSinceCreate": 3,
-      "commentCount": 0,
-      "recentActivity": 0,
+      "createdAt": "2026-07-07T12:41:02Z",
+      "updatedAt": "2026-11-26T09:13:46Z",
+      "daysSinceUpdate": 4,
+      "daysSinceCreate": 146,
+      "commentCount": 8,
+      "recentActivity": 2,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 0,
@@ -89,12 +31,31 @@
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "## Related documentation\n\nhttps://github.com/alphagov/govuk-design-system/blob/88066fd8759ff83ac0b46e98b256e4c507746fc4/docs/contributing/handling-deleted-urls.md?plain=1#L26-L40\n\n## Suggestion\n\nThis is no longer the case since #5593 – I clearly missed this, sorry! 🫣 \n\n## Evidence (where applicable)",
-      "recentComments": [],
+      "bodyExcerpt": "### Provide a general summary of the issue here\n\nScenario: `useInteractionModality` reports \"mouse\" when screen reader user interacts\n   GIVEN a user has started their screenreader (JAWS or NVDA) and a chromium browser (Chrome)\n   WHEN the user interacts with the page clicking a button\n   THEN the h",
+      "recentComments": [
+        {
+          "author": "jesusgalhub",
+          "association": "NONE",
+          "createdAt": "2026-11-26T09:13:46Z",
+          "excerpt": "Any news on this one?"
+        },
+        {
+          "author": "chanellebingham",
+          "association": "NONE",
+          "createdAt": "2026-10-20T21:54:56Z",
+          "excerpt": "I measured this on Windows 11 (26H2, build 26300) with Chrome 155.0.8059.40 and NVDA 2026.2, after seeing #10316 was closed. I'm posting the data because it may explain why no event-based check has wo"
+        },
+        {
+          "author": "jesusgalhub",
+          "association": "NONE",
+          "createdAt": "2026-07-15T06:34:51Z",
+          "excerpt": "I created this issue. Feel free to comment and add any information\nhttps://issuetracker.google.com/issues/534943063"
+        }
+      ],
       "repoClass": "large"
     },
     {
-      "score": 34,
+      "score": 36,
       "repo": "nvaccess/nvda",
       "number": 19872,
       "title": "Sound split doesn't reset when switching back from the secure desktop",
@@ -108,11 +69,11 @@
         "bug squash target"
       ],
       "createdAt": "2026-03-30T00:22:45Z",
-      "updatedAt": "2026-11-19T03:18:03Z",
+      "updatedAt": "2026-11-26T08:34:46Z",
       "daysSinceUpdate": 4,
-      "daysSinceCreate": 238,
-      "commentCount": 1,
-      "recentActivity": 1,
+      "daysSinceCreate": 245,
+      "commentCount": 2,
+      "recentActivity": 2,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 0,
@@ -125,6 +86,12 @@
       "bodyExcerpt": "### Brief summary\n\nSound split works on the secure desktop, and doesn't reset after unlocking the machine.\n\n### Steps to reproduce\n\n1. Switch to the secure desktop, e.g. lock the machine.\n2. Activate sound split.\n3. Switch back to the regular desktop.\n\n### Actual behavior\n\n1. Sound split activates, ",
       "recentComments": [
         {
+          "author": "CyrilleB79",
+          "association": "COLLABORATOR",
+          "createdAt": "2026-11-26T08:34:46Z",
+          "excerpt": "I wonder what happens in the following cases:\n1. In the session of User1, activate sound split\n2. User1 locks their session (without disconnecting)\n3. User2 opens their session\n4. User 2 modifies soun"
+        },
+        {
           "author": "seanbudd",
           "association": "MEMBER",
           "createdAt": "2026-11-19T03:18:03Z",
@@ -134,252 +101,121 @@
       "repoClass": "large"
     },
     {
-      "score": 34,
+      "score": -76,
       "repo": "nvaccess/nvda",
-      "number": 20619,
-      "title": "Feature: CLI argument to start after I sign in",
-      "url": "https://github.com/nvaccess/nvda/issues/20619",
+      "number": 18905,
+      "title": "Installers from previous versions of NVDA won't open",
+      "url": "https://github.com/nvaccess/nvda/issues/18905",
       "queryLabel": "good first issue",
       "labels": [
-        "component/installer",
-        "p5",
-        "feature",
-        "feature/configuration",
+        "p2",
+        "quick fix",
         "good first issue",
-        "triaged"
+        "triaged",
+        "bug squash target"
       ],
-      "createdAt": "2026-08-05T03:48:57Z",
-      "updatedAt": "2026-11-17T02:42:29Z",
-      "daysSinceUpdate": 6,
-      "daysSinceCreate": 110,
-      "commentCount": 3,
-      "recentActivity": 1,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "### Is your feature request related to a problem? Please describe.\n\nIn NVDA\"s command line options, there is an argument to run NVDA on the logon screen, but NOT one to start NVDA after signing in: https://download.nvaccess.org/documentation/userGuide.html#CommandLineOptions\n\nThis would be useful, p",
-      "recentComments": [
-        {
-          "author": "SaschaCowley",
-          "association": "MEMBER",
-          "createdAt": "2026-11-17T02:42:28Z",
-          "excerpt": "Given the motivating use-case for this feature seems to be automated deployment of NVDA with start after sign-in enabled for some or all users, we're not sure that a command line option is a good fit "
-        },
-        {
-          "author": "makhlwf",
-          "association": "CONTRIBUTOR",
-          "createdAt": "2026-08-16T18:58:07Z",
-          "excerpt": "> Hi! I’d like to work on this issue if it’s still available. I’ll keep the change scoped to adding the command-line option and matching the existing “start NVDA after sign-in” setting behavior.\n\nThis"
-        },
-        {
-          "author": "ShlokShar",
-          "association": "NONE",
-          "createdAt": "2026-08-16T18:48:44Z",
-          "excerpt": "Hi! I’d like to work on this issue if it’s still available. I’ll keep the change scoped to adding the command-line option and matching the existing “start NVDA after sign-in” setting behavior."
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 28,
-      "repo": "adobe/react-spectrum",
-      "number": 2806,
-      "title": "Unit in NumberField cannot be deleted (for some units/ unit-displays)",
-      "url": "https://github.com/adobe/react-spectrum/issues/2806",
-      "queryLabel": "help wanted",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "createdAt": "2022-02-04T15:55:35Z",
-      "updatedAt": "2026-11-17T13:29:34Z",
-      "daysSinceUpdate": 6,
-      "daysSinceCreate": 1753,
-      "commentCount": 13,
-      "recentActivity": 4,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "<!---\nThanks for filing an issue 😄! Before you submit, please read the following:\n\nSearch open/closed issues before submitting since someone might have asked the same thing before!\n-->\n\n# 🐛 Bug Report \nI am using the useNumberField with the \"formatOptions\" option to add units to the number fields.\n\n",
-      "recentComments": [
-        {
-          "author": "shubham-cpp",
-          "association": "NONE",
-          "createdAt": "2026-11-17T13:29:34Z",
-          "excerpt": "@teoarjun @dilipsaroj, no PR after 18 days, so I've implemented the approved approach. Opening a PR; happy to close it if yours is close."
-        },
-        {
-          "author": "dilipsaroj",
-          "association": "NONE",
-          "createdAt": "2026-10-30T10:17:56Z",
-          "excerpt": "@teoarjun are you still planning to open a PR for this? If not, I'd like to pick it up with the approach snowystinger suggested (accept a partial unit literal, falling back to deleting the whole unit)"
-        },
-        {
-          "author": "snowystinger",
-          "association": "MEMBER",
-          "createdAt": "2026-09-29T09:21:37Z",
-          "excerpt": "> The straightforward fix is to let isValidPartialNumber accept a remainder that is a prefix of some known literal\n\nI think this would be the goal so that typing works as you noted. If there are tests"
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 24,
-      "repo": "adobe/react-spectrum",
-      "number": 6460,
-      "title": "[RAC] Focus events for collection items",
-      "url": "https://github.com/adobe/react-spectrum/issues/6460",
-      "queryLabel": "help wanted",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "createdAt": "2024-05-29T01:29:09Z",
-      "updatedAt": "2026-11-19T00:48:58Z",
-      "daysSinceUpdate": 4,
-      "daysSinceCreate": 908,
-      "commentCount": 3,
-      "recentActivity": 2,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "### Provide a general summary of the feature here\n\n`ListBoxItem`, `GridListItem`, `MenuItem`, and `Row` expose hover state via `onHoverStart`, `onHoverEnd`, and `onHoverChange`. For the sake of keyboard accessibility I generally try to have parity between hover and focus behaviors, so I was sad to f",
-      "recentComments": [
-        {
-          "author": "bellussi1",
-          "association": "CONTRIBUTOR",
-          "createdAt": "2026-11-19T00:48:58Z",
-          "excerpt": "Following #10993 (TreeItem), I opened https://github.com/adobe/react-spectrum/pull/10997 to add FocusEvents support to ColorSwatchPickerItem."
-        },
-        {
-          "author": "bellussi1",
-          "association": "CONTRIBUTOR",
-          "createdAt": "2026-11-18T12:47:20Z",
-          "excerpt": "Following #10822 (`GridListItem`) and #10857 (`Table` `Row`), I am opening a PR to add `FocusEvents` (`onFocus`, `onBlur`, `onFocusChange`) support to `TreeItem`."
-        },
-        {
-          "author": "LFDanLu",
-          "association": "MEMBER",
-          "createdAt": "2024-06-06T20:47:55Z",
-          "excerpt": "This sounds reasonable, would definitely be good to have parity with the hover events. "
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 22,
-      "repo": "adobe/react-spectrum",
-      "number": 2333,
-      "title": "combobox open state breaks for initially-empty async searches",
-      "url": "https://github.com/adobe/react-spectrum/issues/2333",
-      "queryLabel": "help wanted",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "createdAt": "2021-09-14T22:32:54Z",
-      "updatedAt": "2026-11-18T13:27:13Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 1895,
-      "commentCount": 9,
-      "recentActivity": 1,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "<!---\nThanks for filing an issue 😄! Before you submit, please read the following:\n\nSearch open/closed issues before submitting since someone might have asked the same thing before!\n-->\n\n# 🐛 Bug Report \n\n`useComboBoxState` doesn't set `isOpen` properly when dealing with initially empty async collecti",
-      "recentComments": [
-        {
-          "author": "bellussi1",
-          "association": "CONTRIBUTOR",
-          "createdAt": "2026-11-18T13:27:13Z",
-          "excerpt": "I am opening a PR extending `useComboBoxState`'s `closedDueToEmpty` tracking from #9823 so initially-empty async searches also open once the first query's results arrive, without requiring `allowsEmpt"
-        },
-        {
-          "author": "ashleyryan",
-          "association": "NONE",
-          "createdAt": "2023-11-02T18:58:36Z",
-          "excerpt": "Chiming in that we had a report from a consumer using our combobox with the same issue - they make a fetch request onInputChange, and when the first letter is typed, the combobox does not open because"
-        },
-        {
-          "author": "LFDanLu",
-          "association": "MEMBER",
-          "createdAt": "2021-09-15T18:44:05Z",
-          "excerpt": "IMO it would be good to revisit the logic and see if we can something working w/o \"allowEmptyCollection\""
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 20,
-      "repo": "nvaccess/nvda",
-      "number": 6027,
-      "title": "nvdaInProcUtils_dumpOnCrash: Disable COM's catch-all exception handler",
-      "url": "https://github.com/nvaccess/nvda/issues/6027",
-      "queryLabel": "good first issue",
-      "labels": [
-        "p4",
-        "audience/nvda-dev",
-        "good first issue",
-        "triaged"
-      ],
-      "createdAt": "2016-06-01T02:09:33Z",
-      "updatedAt": "2026-11-19T03:35:48Z",
-      "daysSinceUpdate": 4,
-      "daysSinceCreate": 3827,
-      "commentCount": 9,
+      "createdAt": "2025-09-11T23:37:32Z",
+      "updatedAt": "2026-11-27T06:09:23Z",
+      "daysSinceUpdate": 3,
+      "daysSinceCreate": 444,
+      "commentCount": 10,
       "recentActivity": 0,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 0,
       "prSubmitted": 0,
-      "linkedOpenPRs": [],
+      "linkedOpenPRs": [
+        {
+          "number": 21031,
+          "title": "Keep the installed configuration when an earlier NVDA installer can't load it",
+          "url": "https://github.com/nvaccess/nvda/pull/21031",
+          "createdAt": "2026-10-19T14:25:20Z"
+        }
+      ],
       "checkboxes": {
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "Got this idea from [Mozilla bug 1277075](https://bugzilla.mozilla.org/show_bug.cgi?id=1277075). Quoting that bug:\n\n> By default, when COM invokes a method from a stub (ie, the client is remote), it includes a catch-all exception handler that ends up suppressing important things like assertions and c",
+      "bodyExcerpt": "<!-- Please read the text in this edit area before filling in the required information.\nPlease carefully read NVDA's wiki article on how to complete this template and provide the necessary files.\nIssues may be closed if the required information is not available.\nhttps://github.com/nvaccess/nvda/blob",
       "recentComments": [
         {
           "author": "seanbudd",
           "association": "MEMBER",
-          "createdAt": "2025-08-20T04:08:26Z",
-          "excerpt": "This issue just aids in debugging information. As there is no direct user impact, changing priority to p4"
+          "createdAt": "2025-10-06T04:41:38Z",
+          "excerpt": "Yes we could update `InstallingOverNewerVersionDialog` to add a message about config being reset if it is going to be reset after installing. Currently the message is:\n\n> \"You are attempting to instal"
         },
         {
-          "author": "jcsteh",
-          "association": "CONTRIBUTOR",
-          "createdAt": "2025-02-01T01:27:27Z",
-          "excerpt": "This is still valid if AppModule.dumpOnCrash is used. Without this fix, COM might silently catch and ignore an exception or assertion that actually matters. That said, I'm not sure how often developer"
+          "author": "seanbudd",
+          "association": "MEMBER",
+          "createdAt": "2025-09-12T06:17:57Z",
+          "excerpt": "Yes, only the installer itself. The installer doesn't save any config changes to disk"
         },
         {
-          "author": "Adriani90",
-          "association": "COLLABORATOR",
-          "createdAt": "2025-01-31T12:54:28Z",
-          "excerpt": "cc: @jcsteh should we close this? Or is it still valid?"
+          "author": "harun-342",
+          "association": "NONE",
+          "createdAt": "2025-09-12T06:16:47Z",
+          "excerpt": "@seanbudd\nThe only thing that will be reset is the installer itself, right? If our installed NVDAs were also reset, that would also disrupt our current settings. But if you're only aiming to reset the"
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -109,
+      "repo": "nvaccess/nvda",
+      "number": 19286,
+      "title": "NVDA Does not Pronounce Completely the last part of the last syllable of the last word or character name After a While Working",
+      "url": "https://github.com/nvaccess/nvda/issues/19286",
+      "queryLabel": "good first issue",
+      "labels": [
+        "bug",
+        "component/user-documentation",
+        "p4",
+        "quick fix",
+        "component/audio",
+        "good first issue",
+        "triaged"
+      ],
+      "createdAt": "2025-11-26T13:49:30Z",
+      "updatedAt": "2026-11-27T09:10:11Z",
+      "daysSinceUpdate": 3,
+      "daysSinceCreate": 369,
+      "commentCount": 28,
+      "recentActivity": 6,
+      "maintainerGreen": 0,
+      "maintainerRed": 1,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [
+        {
+          "number": 21131,
+          "title": "Add White noise volume setting to the Audio settings panel",
+          "url": "https://github.com/nvaccess/nvda/pull/21131",
+          "createdAt": "2026-11-10T18:45:19Z"
+        }
+      ],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "### Brief summary\n\nAfter a while working with windows or web pages or for example moving in a text editor software like Word or text aria character by character and word by word, this issue occurs.\nI even disabled all add-on but it was not effective.\nI have attached three logs.\nI installed NVDA agai",
+      "recentComments": [
+        {
+          "author": "Yashu16",
+          "association": "NONE",
+          "createdAt": "2026-11-11T02:56:57Z",
+          "excerpt": "Thanks @seanbudd, I've moved the changelog entry to the 2027.2 \"New Features\" section, next to the other new setting there, and updated the PR description to match.\n\nAnd I have made sure it's merging "
+        },
+        {
+          "author": "seanbudd",
+          "association": "MEMBER",
+          "createdAt": "2026-11-10T23:31:08Z",
+          "excerpt": "@Yashu16 - 2027.2 has started, can you please make sure to merge in the latest master from nvaccess/nvda and put the changelog entry in the 2027.2 section"
+        },
+        {
+          "author": "Yashu16",
+          "association": "NONE",
+          "createdAt": "2026-11-10T18:54:03Z",
+          "excerpt": "I've opened a draft PR for this: https://github.com/nvaccess/nvda/pull/21131\n\nIt adds a \"White noise volume\" setting to the Audio panel after \"Time to keep audio device awake after speech\", documents "
         }
       ],
       "repoClass": "large"
@@ -387,13 +223,13 @@
   ],
   "allRanked": [
     {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
+      "score": 36,
+      "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 6333,
-      "title": "Update Organisation colours section to link to GOV.UK Frontend technical documentation",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6333",
-      "daysSinceUpdate": 5,
+      "number": 10310,
+      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
+      "url": "https://github.com/adobe/react-spectrum/issues/10310",
+      "daysSinceUpdate": 4,
       "claimedRecent": 0,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
@@ -401,35 +237,7 @@
       "maintainerRed": 0
     },
     {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
-      "repoClass": "large",
-      "number": 6358,
-      "title": "Update documentation of colours page to link the component specific colours that exist",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6358",
-      "daysSinceUpdate": 5,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 45,
-      "repo": "alphagov/govuk-design-system",
-      "repoClass": "large",
-      "number": 6416,
-      "title": "Contribution docs on redirecting pages is outdated",
-      "url": "https://github.com/alphagov/govuk-design-system/issues/6416",
-      "daysSinceUpdate": 3,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 34,
+      "score": 36,
       "repo": "nvaccess/nvda",
       "repoClass": "large",
       "number": 19872,
@@ -443,74 +251,32 @@
       "maintainerRed": 0
     },
     {
-      "score": 34,
+      "score": -76,
       "repo": "nvaccess/nvda",
       "repoClass": "large",
-      "number": 20619,
-      "title": "Feature: CLI argument to start after I sign in",
-      "url": "https://github.com/nvaccess/nvda/issues/20619",
-      "daysSinceUpdate": 6,
+      "number": 18905,
+      "title": "Installers from previous versions of NVDA won't open",
+      "url": "https://github.com/nvaccess/nvda/issues/18905",
+      "daysSinceUpdate": 3,
       "claimedRecent": 0,
       "prSubmitted": 0,
-      "linkedOpenPRs": 0,
+      "linkedOpenPRs": 1,
       "maintainerGreen": 0,
       "maintainerRed": 0
     },
     {
-      "score": 28,
-      "repo": "adobe/react-spectrum",
-      "repoClass": "large",
-      "number": 2806,
-      "title": "Unit in NumberField cannot be deleted (for some units/ unit-displays)",
-      "url": "https://github.com/adobe/react-spectrum/issues/2806",
-      "daysSinceUpdate": 6,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 24,
-      "repo": "adobe/react-spectrum",
-      "repoClass": "large",
-      "number": 6460,
-      "title": "[RAC] Focus events for collection items",
-      "url": "https://github.com/adobe/react-spectrum/issues/6460",
-      "daysSinceUpdate": 4,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 22,
-      "repo": "adobe/react-spectrum",
-      "repoClass": "large",
-      "number": 2333,
-      "title": "combobox open state breaks for initially-empty async searches",
-      "url": "https://github.com/adobe/react-spectrum/issues/2333",
-      "daysSinceUpdate": 5,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": 0,
-      "maintainerGreen": 0,
-      "maintainerRed": 0
-    },
-    {
-      "score": 20,
+      "score": -109,
       "repo": "nvaccess/nvda",
       "repoClass": "large",
-      "number": 6027,
-      "title": "nvdaInProcUtils_dumpOnCrash: Disable COM's catch-all exception handler",
-      "url": "https://github.com/nvaccess/nvda/issues/6027",
-      "daysSinceUpdate": 4,
+      "number": 19286,
+      "title": "NVDA Does not Pronounce Completely the last part of the last syllable of the last word or character name After a While Working",
+      "url": "https://github.com/nvaccess/nvda/issues/19286",
+      "daysSinceUpdate": 3,
       "claimedRecent": 0,
       "prSubmitted": 0,
-      "linkedOpenPRs": 0,
+      "linkedOpenPRs": 1,
       "maintainerGreen": 0,
-      "maintainerRed": 0
+      "maintainerRed": 1
     }
   ]
 }
