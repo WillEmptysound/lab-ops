@@ -1,221 +1,211 @@
 {
-  "scannedAt": "2026-11-30T20:45:09Z",
+  "scannedAt": "2026-12-07T21:19:30Z",
   "count": 4,
   "countLarge": 4,
   "countSmall": 0,
   "topIssues": [
     {
-      "score": 36,
+      "score": 20,
       "repo": "adobe/react-spectrum",
-      "number": 10310,
-      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
-      "url": "https://github.com/adobe/react-spectrum/issues/10310",
-      "queryLabel": "help wanted",
+      "number": 5611,
+      "title": "Tabs component, trigger onSelectionChange on hover",
+      "url": "https://github.com/adobe/react-spectrum/issues/5611",
+      "queryLabel": "good first issue",
       "labels": [
         "bug",
         "help wanted",
-        "accessibility"
+        "good first issue"
       ],
-      "createdAt": "2026-07-07T12:41:02Z",
-      "updatedAt": "2026-11-26T09:13:46Z",
-      "daysSinceUpdate": 4,
-      "daysSinceCreate": 146,
-      "commentCount": 8,
-      "recentActivity": 2,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "### Provide a general summary of the issue here\n\nScenario: `useInteractionModality` reports \"mouse\" when screen reader user interacts\n   GIVEN a user has started their screenreader (JAWS or NVDA) and a chromium browser (Chrome)\n   WHEN the user interacts with the page clicking a button\n   THEN the h",
-      "recentComments": [
-        {
-          "author": "jesusgalhub",
-          "association": "NONE",
-          "createdAt": "2026-11-26T09:13:46Z",
-          "excerpt": "Any news on this one?"
-        },
-        {
-          "author": "chanellebingham",
-          "association": "NONE",
-          "createdAt": "2026-10-20T21:54:56Z",
-          "excerpt": "I measured this on Windows 11 (26H2, build 26300) with Chrome 155.0.8059.40 and NVDA 2026.2, after seeing #10316 was closed. I'm posting the data because it may explain why no event-based check has wo"
-        },
-        {
-          "author": "jesusgalhub",
-          "association": "NONE",
-          "createdAt": "2026-07-15T06:34:51Z",
-          "excerpt": "I created this issue. Feel free to comment and add any information\nhttps://issuetracker.google.com/issues/534943063"
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": 36,
-      "repo": "nvaccess/nvda",
-      "number": 19872,
-      "title": "Sound split doesn't reset when switching back from the secure desktop",
-      "url": "https://github.com/nvaccess/nvda/issues/19872",
-      "queryLabel": "good first issue",
-      "labels": [
-        "bug",
-        "p2",
-        "good first issue",
-        "triaged",
-        "bug squash target"
-      ],
-      "createdAt": "2026-03-30T00:22:45Z",
-      "updatedAt": "2026-11-26T08:34:46Z",
-      "daysSinceUpdate": 4,
-      "daysSinceCreate": 245,
-      "commentCount": 2,
-      "recentActivity": 2,
-      "maintainerGreen": 0,
-      "maintainerRed": 0,
-      "claimedRecent": 0,
-      "prSubmitted": 0,
-      "linkedOpenPRs": [],
-      "checkboxes": {
-        "total": 0,
-        "done": 0
-      },
-      "bodyExcerpt": "### Brief summary\n\nSound split works on the secure desktop, and doesn't reset after unlocking the machine.\n\n### Steps to reproduce\n\n1. Switch to the secure desktop, e.g. lock the machine.\n2. Activate sound split.\n3. Switch back to the regular desktop.\n\n### Actual behavior\n\n1. Sound split activates, ",
-      "recentComments": [
-        {
-          "author": "CyrilleB79",
-          "association": "COLLABORATOR",
-          "createdAt": "2026-11-26T08:34:46Z",
-          "excerpt": "I wonder what happens in the following cases:\n1. In the session of User1, activate sound split\n2. User1 locks their session (without disconnecting)\n3. User2 opens their session\n4. User 2 modifies soun"
-        },
-        {
-          "author": "seanbudd",
-          "association": "MEMBER",
-          "createdAt": "2026-11-19T03:18:03Z",
-          "excerpt": "Let's go with \"Sound split doesn't do anything on the secure desktop.\""
-        }
-      ],
-      "repoClass": "large"
-    },
-    {
-      "score": -76,
-      "repo": "nvaccess/nvda",
-      "number": 18905,
-      "title": "Installers from previous versions of NVDA won't open",
-      "url": "https://github.com/nvaccess/nvda/issues/18905",
-      "queryLabel": "good first issue",
-      "labels": [
-        "p2",
-        "quick fix",
-        "good first issue",
-        "triaged",
-        "bug squash target"
-      ],
-      "createdAt": "2025-09-11T23:37:32Z",
-      "updatedAt": "2026-11-27T06:09:23Z",
-      "daysSinceUpdate": 3,
-      "daysSinceCreate": 444,
-      "commentCount": 10,
+      "createdAt": "2023-12-20T22:04:17Z",
+      "updatedAt": "2026-12-02T21:05:51Z",
+      "daysSinceUpdate": 5,
+      "daysSinceCreate": 1082,
+      "commentCount": 5,
       "recentActivity": 0,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 0,
       "prSubmitted": 0,
-      "linkedOpenPRs": [
-        {
-          "number": 21031,
-          "title": "Keep the installed configuration when an earlier NVDA installer can't load it",
-          "url": "https://github.com/nvaccess/nvda/pull/21031",
-          "createdAt": "2026-10-19T14:25:20Z"
-        }
-      ],
+      "linkedOpenPRs": [],
       "checkboxes": {
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "<!-- Please read the text in this edit area before filling in the required information.\nPlease carefully read NVDA's wiki article on how to complete this template and provide the necessary files.\nIssues may be closed if the required information is not available.\nhttps://github.com/nvaccess/nvda/blob",
+      "bodyExcerpt": "### Provide a general summary of the issue here\n\nThis is the component i'm using:\n```\n<Tabs onSelectionChange={(key) => {\n\t\t\talert(key);\n\t\t}}>\n  <TabList aria-label=\"Input settings\">\n    <Tab id=\"mouse\">Mouse Settings</Tab>\n    <Tab id=\"keyboard\">Keyboard Settings</Tab>\n  </TabList>\n  <TabPanel id=\"",
       "recentComments": [
         {
-          "author": "seanbudd",
+          "author": "snowystinger",
           "association": "MEMBER",
-          "createdAt": "2025-10-06T04:41:38Z",
-          "excerpt": "Yes we could update `InstallingOverNewerVersionDialog` to add a message about config being reset if it is going to be reset after installing. Currently the message is:\n\n> \"You are attempting to instal"
+          "createdAt": "2024-09-24T02:35:12Z",
+          "excerpt": "Possibly, looks like a good avenue to explore. Would you like to open a PR to test it out?\nThank you!"
         },
         {
-          "author": "seanbudd",
-          "association": "MEMBER",
-          "createdAt": "2025-09-12T06:17:57Z",
-          "excerpt": "Yes, only the installer itself. The installer doesn't save any config changes to disk"
-        },
-        {
-          "author": "harun-342",
+          "author": "AndrewLeedham",
           "association": "NONE",
-          "createdAt": "2025-09-12T06:16:47Z",
-          "excerpt": "@seanbudd\nThe only thing that will be reset is the installer itself, right? If our installed NVDAs were also reset, that would also disrupt our current settings. But if you're only aiming to reset the"
+          "createdAt": "2024-09-20T15:14:28Z",
+          "excerpt": "Would a potential solution/workaround be to run `cancel` [from here](https://github.com/adobe/react-spectrum/blob/6193c40ee3c572f90b0347c690c00685906a153e/packages/%40react-aria/interactions/src/usePr"
+        },
+        {
+          "author": "snowystinger",
+          "association": "MEMBER",
+          "createdAt": "2024-04-22T20:32:44Z",
+          "excerpt": "This appears to be an issue in some cases where a new tab is opened and receives focus in some browsers, such as Chrome. When you come back to the original tab, a hover event will trigger onSelectionC"
         }
       ],
       "repoClass": "large"
     },
     {
-      "score": -109,
-      "repo": "nvaccess/nvda",
-      "number": 19286,
-      "title": "NVDA Does not Pronounce Completely the last part of the last syllable of the last word or character name After a While Working",
-      "url": "https://github.com/nvaccess/nvda/issues/19286",
-      "queryLabel": "good first issue",
+      "score": 11,
+      "repo": "adobe/react-spectrum",
+      "number": 10959,
+      "title": "Ship the React Aria agent skill inside the react-aria-components npm package",
+      "url": "https://github.com/adobe/react-spectrum/issues/10959",
+      "queryLabel": "documentation",
+      "labels": [
+        "documentation"
+      ],
+      "createdAt": "2026-11-12T21:30:08Z",
+      "updatedAt": "2026-12-02T19:18:21Z",
+      "daysSinceUpdate": 5,
+      "daysSinceCreate": 24,
+      "commentCount": 3,
+      "recentActivity": 3,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "### Provide a general summary of the feature here\n\nShip the React Aria agent skill inside the `react-aria-components` npm package, under `skills/react-aria/SKILL.md`, so that package managers with agent-skill support can link it straight from `node_modules`.\n\n### 🤔 Expected Behavior?\n\nAfter installi",
+      "recentComments": [
+        {
+          "author": "paradox8239-k2",
+          "association": "NONE",
+          "createdAt": "2026-12-02T19:18:21Z",
+          "excerpt": "Makes sense, thanks for the update!"
+        },
+        {
+          "author": "reidbarber",
+          "association": "MEMBER",
+          "createdAt": "2026-12-01T18:09:04Z",
+          "excerpt": "@paradox8239-k2 We're still looking at a few solutions for this general problem of version skew with agent skills. We want to have a good plan here before committing to a specific solution, and we sho"
+        },
+        {
+          "author": "paradox8239-k2",
+          "association": "NONE",
+          "createdAt": "2026-12-01T17:50:53Z",
+          "excerpt": "Hi! I'd like to work on this issue. Could you please assign it to me?"
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -20,
+      "repo": "adobe/react-spectrum",
+      "number": 5934,
+      "title": "useLongPress should be cancelled on multiple touches",
+      "url": "https://github.com/adobe/react-spectrum/issues/5934",
+      "queryLabel": "help wanted",
       "labels": [
         "bug",
-        "component/user-documentation",
-        "p4",
-        "quick fix",
-        "component/audio",
-        "good first issue",
-        "triaged"
+        "help wanted"
       ],
-      "createdAt": "2025-11-26T13:49:30Z",
-      "updatedAt": "2026-11-27T09:10:11Z",
-      "daysSinceUpdate": 3,
-      "daysSinceCreate": 369,
-      "commentCount": 28,
-      "recentActivity": 6,
+      "createdAt": "2024-02-24T02:09:36Z",
+      "updatedAt": "2026-12-02T21:05:52Z",
+      "daysSinceUpdate": 5,
+      "daysSinceCreate": 1017,
+      "commentCount": 3,
+      "recentActivity": 0,
       "maintainerGreen": 0,
-      "maintainerRed": 1,
-      "claimedRecent": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "### Provide a general summary of the feature here\n\nHi there!\n\nI just received an accessibility issue from a user (see: https://github.com/aeharding/voyager/issues/1254).\n\n> 3-finger double tap cause [long press menu] to open. This is commonly used as an accessibility shortcut. I use it for full scre",
+      "recentComments": [
+        {
+          "author": "giaBaoJS",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-08-29T03:45:30Z",
+          "excerpt": "Hi @kalayciburak, are you still working on this? It has looked unclaimed for a few weeks, so I am picking it up. Happy to step back if you already have a branch in progress."
+        },
+        {
+          "author": "kalayciburak",
+          "association": "NONE",
+          "createdAt": "2026-07-21T10:54:51Z",
+          "excerpt": "I’d like to work on this. I’ll add a regression test covering a second touch before the threshold and keep the fix scoped to cancelling the pending long press."
+        },
+        {
+          "author": "reidbarber",
+          "association": "MEMBER",
+          "createdAt": "2024-02-26T15:44:33Z",
+          "excerpt": "Cancelling the long press seem like the correct behavior in this case, and matches native iOS and Android behavior."
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -152,
+      "repo": "adobe/react-spectrum",
+      "number": 5837,
+      "title": "Disable entire ListBox without needing to set disabledKeys",
+      "url": "https://github.com/adobe/react-spectrum/issues/5837",
+      "queryLabel": "good first issue",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "ListBox",
+        "accessibility"
+      ],
+      "createdAt": "2024-02-08T05:30:39Z",
+      "updatedAt": "2026-12-07T02:04:16Z",
+      "daysSinceUpdate": 0,
+      "daysSinceCreate": 1033,
+      "commentCount": 7,
+      "recentActivity": 4,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 2,
       "prSubmitted": 0,
       "linkedOpenPRs": [
         {
-          "number": 21131,
-          "title": "Add White noise volume setting to the Audio settings panel",
-          "url": "https://github.com/nvaccess/nvda/pull/21131",
-          "createdAt": "2026-11-10T18:45:19Z"
+          "number": 10619,
+          "title": "fix(listbox): support disabling entire listboxes",
+          "url": "https://github.com/adobe/react-spectrum/pull/10619",
+          "createdAt": "2026-09-21T01:49:39Z"
         }
       ],
       "checkboxes": {
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Brief summary\n\nAfter a while working with windows or web pages or for example moving in a text editor software like Word or text aria character by character and word by word, this issue occurs.\nI even disabled all add-on but it was not effective.\nI have attached three logs.\nI installed NVDA agai",
+      "bodyExcerpt": "### Provide a general summary of the feature here\n\nHey folks,\n\nI have a ListBox which is displayed inline (aka not popped out by a trigger) inside a component which can be disabled. I'd like to be able to disable a ListBox component entirely without needing to know ahead of time what the items are w",
       "recentComments": [
         {
-          "author": "Yashu16",
-          "association": "NONE",
-          "createdAt": "2026-11-11T02:56:57Z",
-          "excerpt": "Thanks @seanbudd, I've moved the changelog entry to the 2027.2 \"New Features\" section, next to the other new setting there, and updated the PR description to match.\n\nAnd I have made sure it's merging "
-        },
-        {
-          "author": "seanbudd",
+          "author": "snowystinger",
           "association": "MEMBER",
-          "createdAt": "2026-11-10T23:31:08Z",
-          "excerpt": "@Yashu16 - 2027.2 has started, can you please make sure to merge in the latest master from nvaccess/nvda and put the changelog entry in the 2027.2 section"
+          "createdAt": "2026-12-07T02:04:15Z",
+          "excerpt": "I'm very sorry, I don't have anything ready off the top of my head. You'll want to look for Issues that have clear guidance from the team and don't have a PR already open."
         },
         {
-          "author": "Yashu16",
+          "author": "Yash-Tamboli",
           "association": "NONE",
-          "createdAt": "2026-11-10T18:54:03Z",
-          "excerpt": "I've opened a draft PR for this: https://github.com/nvaccess/nvda/pull/21131\n\nIt adds a \"White noise volume\" setting to the Audio panel after \"Time to keep audio device awake after speech\", documents "
+          "createdAt": "2026-12-04T16:52:48Z",
+          "excerpt": "Thanks for the clarification, @snowystinger! Since there's already an open PR addressing this issue, could you please point me towards another issue in this repository that needs attention? I'm genuin"
+        },
+        {
+          "author": "snowystinger",
+          "association": "MEMBER",
+          "createdAt": "2026-12-03T20:26:22Z",
+          "excerpt": "Please look at the top of the issue or in the comments, there is already a PR open. If you are interested in helping and have thoughts on this feature, then you can comment on that PR."
         }
       ],
       "repoClass": "large"
@@ -223,13 +213,13 @@
   ],
   "allRanked": [
     {
-      "score": 36,
+      "score": 20,
       "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 10310,
-      "title": "useInteractionModality detects JAWS and NVDA as mouse in Chromium",
-      "url": "https://github.com/adobe/react-spectrum/issues/10310",
-      "daysSinceUpdate": 4,
+      "number": 5611,
+      "title": "Tabs component, trigger onSelectionChange on hover",
+      "url": "https://github.com/adobe/react-spectrum/issues/5611",
+      "daysSinceUpdate": 5,
       "claimedRecent": 0,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
@@ -237,46 +227,46 @@
       "maintainerRed": 0
     },
     {
-      "score": 36,
-      "repo": "nvaccess/nvda",
+      "score": 11,
+      "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 19872,
-      "title": "Sound split doesn't reset when switching back from the secure desktop",
-      "url": "https://github.com/nvaccess/nvda/issues/19872",
-      "daysSinceUpdate": 4,
-      "claimedRecent": 0,
+      "number": 10959,
+      "title": "Ship the React Aria agent skill inside the react-aria-components npm package",
+      "url": "https://github.com/adobe/react-spectrum/issues/10959",
+      "daysSinceUpdate": 5,
+      "claimedRecent": 1,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
       "maintainerGreen": 0,
       "maintainerRed": 0
     },
     {
-      "score": -76,
-      "repo": "nvaccess/nvda",
+      "score": -20,
+      "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 18905,
-      "title": "Installers from previous versions of NVDA won't open",
-      "url": "https://github.com/nvaccess/nvda/issues/18905",
-      "daysSinceUpdate": 3,
-      "claimedRecent": 0,
+      "number": 5934,
+      "title": "useLongPress should be cancelled on multiple touches",
+      "url": "https://github.com/adobe/react-spectrum/issues/5934",
+      "daysSinceUpdate": 5,
+      "claimedRecent": 1,
       "prSubmitted": 0,
-      "linkedOpenPRs": 1,
+      "linkedOpenPRs": 0,
       "maintainerGreen": 0,
       "maintainerRed": 0
     },
     {
-      "score": -109,
-      "repo": "nvaccess/nvda",
+      "score": -152,
+      "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 19286,
-      "title": "NVDA Does not Pronounce Completely the last part of the last syllable of the last word or character name After a While Working",
-      "url": "https://github.com/nvaccess/nvda/issues/19286",
-      "daysSinceUpdate": 3,
-      "claimedRecent": 0,
+      "number": 5837,
+      "title": "Disable entire ListBox without needing to set disabledKeys",
+      "url": "https://github.com/adobe/react-spectrum/issues/5837",
+      "daysSinceUpdate": 0,
+      "claimedRecent": 2,
       "prSubmitted": 0,
       "linkedOpenPRs": 1,
       "maintainerGreen": 0,
-      "maintainerRed": 1
+      "maintainerRed": 0
     }
   ]
 }
