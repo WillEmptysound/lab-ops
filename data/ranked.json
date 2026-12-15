@@ -1,27 +1,28 @@
 {
-  "scannedAt": "2026-12-07T21:19:30Z",
-  "count": 4,
-  "countLarge": 4,
+  "scannedAt": "2026-12-15T04:22:58Z",
+  "count": 6,
+  "countLarge": 6,
   "countSmall": 0,
   "topIssues": [
     {
-      "score": 20,
-      "repo": "adobe/react-spectrum",
-      "number": 5611,
-      "title": "Tabs component, trigger onSelectionChange on hover",
-      "url": "https://github.com/adobe/react-spectrum/issues/5611",
+      "score": 30,
+      "repo": "nvaccess/nvda",
+      "number": 18030,
+      "title": "Remove alt+a and alt+c conflicts in NVDA's settings dialog (leave these for the apply button and moving focus to category list)",
+      "url": "https://github.com/nvaccess/nvda/issues/18030",
       "queryLabel": "good first issue",
       "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
+        "p5",
+        "ux",
+        "good first issue",
+        "triaged"
       ],
-      "createdAt": "2023-12-20T22:04:17Z",
-      "updatedAt": "2026-12-02T21:05:51Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 1082,
+      "createdAt": "2025-04-30T01:22:00Z",
+      "updatedAt": "2026-12-15T00:02:48Z",
+      "daysSinceUpdate": 0,
+      "daysSinceCreate": 594,
       "commentCount": 5,
-      "recentActivity": 0,
+      "recentActivity": 3,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 0,
@@ -31,25 +32,67 @@
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Provide a general summary of the issue here\n\nThis is the component i'm using:\n```\n<Tabs onSelectionChange={(key) => {\n\t\t\talert(key);\n\t\t}}>\n  <TabList aria-label=\"Input settings\">\n    <Tab id=\"mouse\">Mouse Settings</Tab>\n    <Tab id=\"keyboard\">Keyboard Settings</Tab>\n  </TabList>\n  <TabPanel id=\"",
+      "bodyExcerpt": "<!-- Please read the text in this edit field before filling it in.\nPlease thoroughly read NVDA's wiki article on how to fill in this template, including how to provide the required files.\nIssues may be closed if the required information is not present.\nhttps://github.com/nvaccess/nvda/blob/master/pr",
       "recentComments": [
         {
-          "author": "snowystinger",
+          "author": "seanbudd",
           "association": "MEMBER",
-          "createdAt": "2024-09-24T02:35:12Z",
-          "excerpt": "Possibly, looks like a good avenue to explore. Would you like to open a PR to test it out?\nThank you!"
+          "createdAt": "2026-12-15T00:02:48Z",
+          "excerpt": "Hi @CyrilleB79 - we think a check to prevent this from happening again would be nice, but not necessary for this issue.\nChanging `alt+c` to just `f6` seems reasonable.\nWe're not concerned about transl"
         },
         {
-          "author": "AndrewLeedham",
+          "author": "CyrilleB79",
+          "association": "COLLABORATOR",
+          "createdAt": "2026-12-13T21:10:47Z",
+          "excerpt": "What about translated content as mentioned in https://github.com/nvaccess/nvda/issues/18030#issuecomment-2850427489?\nIMO, you should at least implement a check, e.g. issuing a warning at least at runt"
+        },
+        {
+          "author": "ahpa5246-lgtm",
           "association": "NONE",
-          "createdAt": "2024-09-20T15:14:28Z",
-          "excerpt": "Would a potential solution/workaround be to run `cancel` [from here](https://github.com/adobe/react-spectrum/blob/6193c40ee3c572f90b0347c690c00685906a153e/packages/%40react-aria/interactions/src/usePr"
+          "createdAt": "2026-12-13T13:44:37Z",
+          "excerpt": "I'd like to work on this issue by resolving the conflicting keyboard shortcuts while preserving the Apply and Categories shortcuts. I plan to use AI assistance during development and manually review a"
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": 24,
+      "repo": "adobe/react-spectrum",
+      "number": 3236,
+      "title": "Investigate onCellAction behavior with selectionMode=\"replace\"",
+      "url": "https://github.com/adobe/react-spectrum/issues/3236",
+      "queryLabel": "help wanted",
+      "labels": [
+        "help wanted"
+      ],
+      "createdAt": "2022-06-15T17:41:56Z",
+      "updatedAt": "2026-12-11T13:14:18Z",
+      "daysSinceUpdate": 3,
+      "daysSinceCreate": 1643,
+      "commentCount": 2,
+      "recentActivity": 2,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "onCellActions behave oddly with selectionMode=\"replace\" (aka highlight selection mode), preventing row selection on click. This is specifically for tables created with the aria hooks, the React Spectrum TableView doesn't support cell actions.\n\nIdeally, onCellAction should behave similarly to onRowAc",
+      "recentComments": [
+        {
+          "author": "narince",
+          "association": "NONE",
+          "createdAt": "2026-12-11T13:14:18Z",
+          "excerpt": "I ran the full browser suite on clean main (8dbf0253) and with the fix. Both runs had the same result: 528 passed, 73 skipped, and two WebKit failures (TokenField caret scrolling and TableView drag-ha"
         },
         {
-          "author": "snowystinger",
-          "association": "MEMBER",
-          "createdAt": "2024-04-22T20:32:44Z",
-          "excerpt": "This appears to be an issue in some cases where a new tab is opened and receives focus in some browsers, such as Chrome. When you come back to the original tab, a hover event will trigger onSelectionC"
+          "author": "narince",
+          "association": "NONE",
+          "createdAt": "2026-12-11T12:14:26Z",
+          "excerpt": "I reproduced this with `useTable` and have a fix with regression tests. A single click selects the row, and a double-click runs the cell action once, matching `onRowAction`."
         }
       ],
       "repoClass": "large"
@@ -65,9 +108,9 @@
         "documentation"
       ],
       "createdAt": "2026-11-12T21:30:08Z",
-      "updatedAt": "2026-12-02T19:18:21Z",
+      "updatedAt": "2026-12-09T22:21:44Z",
       "daysSinceUpdate": 5,
-      "daysSinceCreate": 24,
+      "daysSinceCreate": 32,
       "commentCount": 3,
       "recentActivity": 3,
       "maintainerGreen": 0,
@@ -103,22 +146,26 @@
       "repoClass": "large"
     },
     {
-      "score": -20,
-      "repo": "adobe/react-spectrum",
-      "number": 5934,
-      "title": "useLongPress should be cancelled on multiple touches",
-      "url": "https://github.com/adobe/react-spectrum/issues/5934",
-      "queryLabel": "help wanted",
+      "score": -16,
+      "repo": "nvaccess/nvda",
+      "number": 10692,
+      "title": "Report status of screen curtain at startup when \"Play a sound when toggling screen curtain\" is disabled.",
+      "url": "https://github.com/nvaccess/nvda/issues/10692",
+      "queryLabel": "good first issue",
       "labels": [
-        "bug",
-        "help wanted"
+        "z goodForNewDev (archived)",
+        "p4",
+        "quick fix",
+        "good first issue",
+        "feature/screen-curtain",
+        "triaged"
       ],
-      "createdAt": "2024-02-24T02:09:36Z",
-      "updatedAt": "2026-12-02T21:05:52Z",
-      "daysSinceUpdate": 5,
-      "daysSinceCreate": 1017,
-      "commentCount": 3,
-      "recentActivity": 0,
+      "createdAt": "2020-01-16T23:34:29Z",
+      "updatedAt": "2026-12-09T03:06:27Z",
+      "daysSinceUpdate": 6,
+      "daysSinceCreate": 2524,
+      "commentCount": 26,
+      "recentActivity": 2,
       "maintainerGreen": 0,
       "maintainerRed": 0,
       "claimedRecent": 1,
@@ -128,84 +175,130 @@
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Provide a general summary of the feature here\n\nHi there!\n\nI just received an accessibility issue from a user (see: https://github.com/aeharding/voyager/issues/1254).\n\n> 3-finger double tap cause [long press menu] to open. This is commonly used as an accessibility shortcut. I use it for full scre",
+      "bodyExcerpt": "<!--\nPlease thoroughly read NVDA's wiki article on how to fill in this template, including how to provide the required files.\nIssues may be closed if the required information is not present.\nhttps://github.com/nvaccess/nvda/wiki/Github-issue-template-explanation-and-examples\n-->\n\n### Steps to reprod",
       "recentComments": [
         {
-          "author": "giaBaoJS",
+          "author": "Blindex09",
           "association": "CONTRIBUTOR",
-          "createdAt": "2026-08-29T03:45:30Z",
-          "excerpt": "Hi @kalayciburak, are you still working on this? It has looked unclaimed for a few weeks, so I am picking it up. Happy to step back if you already have a branch in progress."
+          "createdAt": "2026-12-09T03:06:27Z",
+          "excerpt": "I have a fix prepared on a branch in my fork, not yet a PR: https://github.com/Blindex09/nvda-nvaccess/tree/fix10692-announce-screen-curtain\n\nAs the contributing guide asks, I will wait for feedback o"
         },
         {
-          "author": "kalayciburak",
-          "association": "NONE",
-          "createdAt": "2026-07-21T10:54:51Z",
-          "excerpt": "I’d like to work on this. I’ll add a regression test covering a second touch before the threshold and keep the fix scoped to cancelling the pending long press."
+          "author": "Blindex09",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-12-09T00:21:03Z",
+          "excerpt": "Hi! I would like to work on this issue. I read the discussion from May: @makhlwf tried an approach, but I do not see a PR linked. @makhlwf, are you still working on it? If so, I am happy to leave it t"
         },
         {
-          "author": "reidbarber",
-          "association": "MEMBER",
-          "createdAt": "2024-02-26T15:44:33Z",
-          "excerpt": "Cancelling the long press seem like the correct behavior in this case, and matches native iOS and Android behavior."
+          "author": "XLTechie",
+          "association": "COLLABORATOR",
+          "createdAt": "2026-05-08T09:35:06Z",
+          "excerpt": "You could also trigger it to speak using the postNvdaStartup extensionPoint.\n\nIt should definitely speak after \"Starting NVDA\". But probably before automatic reading, as people are likely to silence t"
         }
       ],
       "repoClass": "large"
     },
     {
-      "score": -152,
-      "repo": "adobe/react-spectrum",
-      "number": 5837,
-      "title": "Disable entire ListBox without needing to set disabledKeys",
-      "url": "https://github.com/adobe/react-spectrum/issues/5837",
+      "score": -16,
+      "repo": "nvaccess/nvda",
+      "number": 1690,
+      "title": "Add documentation hints to the welcome dialog",
+      "url": "https://github.com/nvaccess/nvda/issues/1690",
       "queryLabel": "good first issue",
       "labels": [
         "enhancement",
-        "help wanted",
+        "component/NVDA-GUI",
+        "p5",
+        "quick fix",
         "good first issue",
-        "ListBox",
-        "accessibility"
+        "triaged"
       ],
-      "createdAt": "2024-02-08T05:30:39Z",
-      "updatedAt": "2026-12-07T02:04:16Z",
-      "daysSinceUpdate": 0,
-      "daysSinceCreate": 1033,
-      "commentCount": 7,
-      "recentActivity": 4,
+      "createdAt": "2011-07-23T14:00:03Z",
+      "updatedAt": "2026-12-09T02:41:43Z",
+      "daysSinceUpdate": 6,
+      "daysSinceCreate": 5623,
+      "commentCount": 8,
+      "recentActivity": 2,
       "maintainerGreen": 0,
       "maintainerRed": 0,
-      "claimedRecent": 2,
+      "claimedRecent": 1,
       "prSubmitted": 0,
-      "linkedOpenPRs": [
-        {
-          "number": 10619,
-          "title": "fix(listbox): support disabling entire listboxes",
-          "url": "https://github.com/adobe/react-spectrum/pull/10619",
-          "createdAt": "2026-09-21T01:49:39Z"
-        }
-      ],
+      "linkedOpenPRs": [],
       "checkboxes": {
         "total": 0,
         "done": 0
       },
-      "bodyExcerpt": "### Provide a general summary of the feature here\n\nHey folks,\n\nI have a ListBox which is displayed inline (aka not popped out by a trigger) inside a component which can be disabled. I'd like to be able to disable a ListBox component entirely without needing to know ahead of time what the items are w",
+      "bodyExcerpt": "**Reported by clev on 2011-07-23 14:00**\nSeveral new NVDA users ignore the existence of an NVDA documentation and the advantages of reading it. I suggest adding one more sentence to the welcome dialog to try helping a little more on this. Thus, the entire welcome text could be like this:\n\nWelcome to",
       "recentComments": [
         {
-          "author": "snowystinger",
-          "association": "MEMBER",
-          "createdAt": "2026-12-07T02:04:15Z",
-          "excerpt": "I'm very sorry, I don't have anything ready off the top of my head. You'll want to look for Issues that have clear guidance from the team and don't have a PR already open."
+          "author": "Blindex09",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-12-09T02:41:43Z",
+          "excerpt": "I opened a draft PR with a small change: #21283. It uses the wording suggested earlier in this discussion for the last sentence of the Welcome dialog (help including the NVDA User Guide). Feedback is "
         },
         {
-          "author": "Yash-Tamboli",
+          "author": "Blindex09",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-12-09T00:21:00Z",
+          "excerpt": "Hi! I would like to work on this issue. It is triaged (p5, quick fix, good first issue) and I plan to propose a small change to the welcome dialog text, with the matching User Guide update. If someone"
+        },
+        {
+          "author": "bdorer",
           "association": "NONE",
-          "createdAt": "2026-12-04T16:52:48Z",
-          "excerpt": "Thanks for the clarification, @snowystinger! Since there's already an open PR addressing this issue, could you please point me towards another issue in this repository that needs attention? I'm genuin"
+          "createdAt": "2019-03-19T23:11:32Z",
+          "excerpt": "I like the idea. Or provide users shortcuts for NVDA-Menu and may be other important commands. This will make it easier for beginnners."
+        }
+      ],
+      "repoClass": "large"
+    },
+    {
+      "score": -16,
+      "repo": "nvaccess/nvda",
+      "number": 9686,
+      "title": "Add additional ways to restart NVDA",
+      "url": "https://github.com/nvaccess/nvda/issues/9686",
+      "queryLabel": "good first issue",
+      "labels": [
+        "p5",
+        "quick fix",
+        "feature",
+        "good first issue",
+        "triaged"
+      ],
+      "createdAt": "2019-06-06T23:16:26Z",
+      "updatedAt": "2026-12-09T03:06:28Z",
+      "daysSinceUpdate": 6,
+      "daysSinceCreate": 2748,
+      "commentCount": 13,
+      "recentActivity": 2,
+      "maintainerGreen": 0,
+      "maintainerRed": 0,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": [],
+      "checkboxes": {
+        "total": 0,
+        "done": 0
+      },
+      "bodyExcerpt": "<!--\nPlease thoroughly read NVDA's wiki article on how to fill in this template, including how to provide the required files.\nIssues may be closed if the required information is not present.\nhttps://github.com/nvaccess/nvda/wiki/Github-issue-template-explanation-and-examples\n-->\n\n### Is your feature",
+      "recentComments": [
+        {
+          "author": "Blindex09",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-12-09T03:06:28Z",
+          "excerpt": "I have a change prepared on a branch in my fork, not yet a PR: https://github.com/Blindex09/nvda-nvaccess/tree/feat9686-exit-options-command\n\nAs the contributing guide asks, I will wait for feedback o"
         },
         {
-          "author": "snowystinger",
+          "author": "Blindex09",
+          "association": "CONTRIBUTOR",
+          "createdAt": "2026-12-09T00:21:01Z",
+          "excerpt": "Hi! I would like to work on this issue. Since it adds a command, I would like to agree on the design here before writing code. The recent comment about restarting with add-ons disabled looks like the "
+        },
+        {
+          "author": "Qchristensen",
           "association": "MEMBER",
-          "createdAt": "2026-12-03T20:26:22Z",
-          "excerpt": "Please look at the top of the issue or in the comments, there is already a PR open. If you are interested in helping and have thoughts on this feature, then you can comment on that PR."
+          "createdAt": "2026-10-07T23:44:40Z",
+          "excerpt": "Having Issue 11538 resolved makes getting a debug log easier.  But the initial issue here still exists - Having just had a user tell me they couldn't restart with add-ons disabled because the exit dia"
         }
       ],
       "repoClass": "large"
@@ -213,13 +306,27 @@
   ],
   "allRanked": [
     {
-      "score": 20,
+      "score": 30,
+      "repo": "nvaccess/nvda",
+      "repoClass": "large",
+      "number": 18030,
+      "title": "Remove alt+a and alt+c conflicts in NVDA's settings dialog (leave these for the apply button and moving focus to category list)",
+      "url": "https://github.com/nvaccess/nvda/issues/18030",
+      "daysSinceUpdate": 0,
+      "claimedRecent": 0,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": 24,
       "repo": "adobe/react-spectrum",
       "repoClass": "large",
-      "number": 5611,
-      "title": "Tabs component, trigger onSelectionChange on hover",
-      "url": "https://github.com/adobe/react-spectrum/issues/5611",
-      "daysSinceUpdate": 5,
+      "number": 3236,
+      "title": "Investigate onCellAction behavior with selectionMode=\"replace\"",
+      "url": "https://github.com/adobe/react-spectrum/issues/3236",
+      "daysSinceUpdate": 3,
       "claimedRecent": 0,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
@@ -241,13 +348,13 @@
       "maintainerRed": 0
     },
     {
-      "score": -20,
-      "repo": "adobe/react-spectrum",
+      "score": -16,
+      "repo": "nvaccess/nvda",
       "repoClass": "large",
-      "number": 5934,
-      "title": "useLongPress should be cancelled on multiple touches",
-      "url": "https://github.com/adobe/react-spectrum/issues/5934",
-      "daysSinceUpdate": 5,
+      "number": 10692,
+      "title": "Report status of screen curtain at startup when \"Play a sound when toggling screen curtain\" is disabled.",
+      "url": "https://github.com/nvaccess/nvda/issues/10692",
+      "daysSinceUpdate": 6,
       "claimedRecent": 1,
       "prSubmitted": 0,
       "linkedOpenPRs": 0,
@@ -255,16 +362,30 @@
       "maintainerRed": 0
     },
     {
-      "score": -152,
-      "repo": "adobe/react-spectrum",
+      "score": -16,
+      "repo": "nvaccess/nvda",
       "repoClass": "large",
-      "number": 5837,
-      "title": "Disable entire ListBox without needing to set disabledKeys",
-      "url": "https://github.com/adobe/react-spectrum/issues/5837",
-      "daysSinceUpdate": 0,
-      "claimedRecent": 2,
+      "number": 1690,
+      "title": "Add documentation hints to the welcome dialog",
+      "url": "https://github.com/nvaccess/nvda/issues/1690",
+      "daysSinceUpdate": 6,
+      "claimedRecent": 1,
       "prSubmitted": 0,
-      "linkedOpenPRs": 1,
+      "linkedOpenPRs": 0,
+      "maintainerGreen": 0,
+      "maintainerRed": 0
+    },
+    {
+      "score": -16,
+      "repo": "nvaccess/nvda",
+      "repoClass": "large",
+      "number": 9686,
+      "title": "Add additional ways to restart NVDA",
+      "url": "https://github.com/nvaccess/nvda/issues/9686",
+      "daysSinceUpdate": 6,
+      "claimedRecent": 1,
+      "prSubmitted": 0,
+      "linkedOpenPRs": 0,
       "maintainerGreen": 0,
       "maintainerRed": 0
     }
